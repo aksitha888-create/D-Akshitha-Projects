@@ -61,6 +61,6 @@ The same files run without changes in ModelSim / QuestaSim, Vivado, or [EDA Play
 └── 08-salt-water-engine-concept/        # concept notes
 ```
 
-## Contact
+## akshithad45@gmail.com
 
 **D Akshitha** · *add your LinkedIn and email here*
