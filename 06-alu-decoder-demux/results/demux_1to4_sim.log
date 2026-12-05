@@ -1,0 +1,11 @@
+VCD info: dumpfile demux_1to4.vcd opened for output.
+---- 1:4 Demultiplexer Simulation ----
+Test 0: d=0 s=00 | y_dataflow=0000 y_behavioral=0000 |    MATCH
+Test 1: d=0 s=01 | y_dataflow=0000 y_behavioral=0000 |    MATCH
+Test 2: d=0 s=10 | y_dataflow=0000 y_behavioral=0000 |    MATCH
+Test 3: d=0 s=11 | y_dataflow=0000 y_behavioral=0000 |    MATCH
+Test 4: d=1 s=00 | y_dataflow=0001 y_behavioral=0001 |    MATCH
+Test 5: d=1 s=01 | y_dataflow=0010 y_behavioral=0010 |    MATCH
+Test 6: d=1 s=10 | y_dataflow=0100 y_behavioral=0100 |    MATCH
+Test 7: d=1 s=11 | y_dataflow=1000 y_behavioral=1000 |    MATCH
+---- Simulation finished ----

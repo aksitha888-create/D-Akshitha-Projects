@@ -1,0 +1,22 @@
+VCD info: dumpfile single_port_ram.vcd opened for output.
+---- WRITE PHASE ----
+t=10000 WRITE addr=0 data=11
+t=20000 WRITE addr=1 data=22
+t=30000 WRITE addr=2 data=33
+t=40000 WRITE addr=3 data=44
+t=50000 WRITE addr=4 data=55
+t=60000 WRITE addr=5 data=66
+t=70000 WRITE addr=6 data=77
+t=80000 WRITE addr=7 data=88
+---- READ PHASE ----
+PASS addr=0 data=11
+PASS addr=1 data=22
+PASS addr=2 data=33
+PASS addr=3 data=44
+PASS addr=4 data=55
+PASS addr=5 data=66
+PASS addr=6 data=77
+PASS addr=7 data=88
+---- OVERWRITE TEST ----
+PASS overwrite addr=3 data=aa
+ALL TESTS PASSED

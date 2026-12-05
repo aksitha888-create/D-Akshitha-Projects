@@ -1,0 +1,42 @@
+=================================================
+   PROJECT 1 : DYNAMIC MEMORY ALLOCATION & RESIZE
+=================================================
+Student Name : D Akshitha
+=================================================
+
+Memory allocated for 10 elements
+
+Initial array contents (size = 10):
+  dyn_arr[0] = 10
+  dyn_arr[1] = 20
+  dyn_arr[2] = 30
+  dyn_arr[3] = 40
+  dyn_arr[4] = 50
+  dyn_arr[5] = 60
+  dyn_arr[6] = 70
+  dyn_arr[7] = 80
+  dyn_arr[8] = 90
+  dyn_arr[9] = 100
+
+Array resized to 15 elements (old data preserved)
+
+Final array contents:
+  dyn_arr[0] = 10          
+  dyn_arr[1] = 20          
+  dyn_arr[2] = 30          
+  dyn_arr[3] = 40          
+  dyn_arr[4] = 50          
+  dyn_arr[5] = 60          
+  dyn_arr[6] = 70          
+  dyn_arr[7] = 80          
+  dyn_arr[8] = 90          
+  dyn_arr[9] = 100          
+  dyn_arr[10] = 110   <-- new
+  dyn_arr[11] = 120   <-- new
+  dyn_arr[12] = 130   <-- new
+  dyn_arr[13] = 140   <-- new
+  dyn_arr[14] = 150   <-- new
+
+Final array size = 15
+Memory released, size now = 0
+=================================================

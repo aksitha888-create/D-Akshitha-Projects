@@ -1,0 +1,65 @@
+VCD info: dumpfile counter_4bit.vcd opened for output.
+t=   0 | rst=1 en=0 up=1 | count= x (xxxx) wrap=x
+t=5000 | rst=1 en=0 up=1 | count= 0 (0000) wrap=0
+--- Up count with wrap ---
+t=16000 | rst=0 en=1 up=1 | count= 0 (0000) wrap=0
+t=25000 | rst=0 en=1 up=1 | count= 1 (0001) wrap=0
+t=35000 | rst=0 en=1 up=1 | count= 2 (0010) wrap=0
+t=45000 | rst=0 en=1 up=1 | count= 3 (0011) wrap=0
+t=55000 | rst=0 en=1 up=1 | count= 4 (0100) wrap=0
+t=65000 | rst=0 en=1 up=1 | count= 5 (0101) wrap=0
+t=75000 | rst=0 en=1 up=1 | count= 6 (0110) wrap=0
+t=85000 | rst=0 en=1 up=1 | count= 7 (0111) wrap=0
+t=95000 | rst=0 en=1 up=1 | count= 8 (1000) wrap=0
+t=105000 | rst=0 en=1 up=1 | count= 9 (1001) wrap=0
+t=115000 | rst=0 en=1 up=1 | count=10 (1010) wrap=0
+t=125000 | rst=0 en=1 up=1 | count=11 (1011) wrap=0
+t=135000 | rst=0 en=1 up=1 | count=12 (1100) wrap=0
+t=145000 | rst=0 en=1 up=1 | count=13 (1101) wrap=0
+t=155000 | rst=0 en=1 up=1 | count=14 (1110) wrap=0
+t=165000 | rst=0 en=1 up=1 | count=15 (1111) wrap=1
+t=175000 | rst=0 en=1 up=1 | count= 0 (0000) wrap=0
+t=185000 | rst=0 en=1 up=1 | count= 1 (0001) wrap=0
+t=195000 | rst=0 en=1 up=1 | count= 2 (0010) wrap=0
+t=205000 | rst=0 en=1 up=1 | count= 3 (0011) wrap=0
+--- Hold (en = 0) ---
+t=215000 | rst=0 en=1 up=1 | count= 4 (0100) wrap=0
+t=216000 | rst=0 en=0 up=1 | count= 4 (0100) wrap=0
+--- Down count with wrap ---
+t=256000 | rst=0 en=1 up=0 | count= 4 (0100) wrap=0
+t=265000 | rst=0 en=1 up=0 | count= 3 (0011) wrap=0
+t=275000 | rst=0 en=1 up=0 | count= 2 (0010) wrap=0
+t=285000 | rst=0 en=1 up=0 | count= 1 (0001) wrap=0
+t=295000 | rst=0 en=1 up=0 | count= 0 (0000) wrap=1
+t=305000 | rst=0 en=1 up=0 | count=15 (1111) wrap=0
+t=315000 | rst=0 en=1 up=0 | count=14 (1110) wrap=0
+t=325000 | rst=0 en=1 up=0 | count=13 (1101) wrap=0
+t=335000 | rst=0 en=1 up=0 | count=12 (1100) wrap=0
+t=345000 | rst=0 en=1 up=0 | count=11 (1011) wrap=0
+t=355000 | rst=0 en=1 up=0 | count=10 (1010) wrap=0
+t=365000 | rst=0 en=1 up=0 | count= 9 (1001) wrap=0
+t=375000 | rst=0 en=1 up=0 | count= 8 (1000) wrap=0
+t=385000 | rst=0 en=1 up=0 | count= 7 (0111) wrap=0
+t=395000 | rst=0 en=1 up=0 | count= 6 (0110) wrap=0
+t=405000 | rst=0 en=1 up=0 | count= 5 (0101) wrap=0
+t=415000 | rst=0 en=1 up=0 | count= 4 (0100) wrap=0
+t=425000 | rst=0 en=1 up=0 | count= 3 (0011) wrap=0
+t=435000 | rst=0 en=1 up=0 | count= 2 (0010) wrap=0
+t=445000 | rst=0 en=1 up=0 | count= 1 (0001) wrap=0
+--- Mid-run reset ---
+t=455000 | rst=0 en=1 up=0 | count= 0 (0000) wrap=1
+t=456000 | rst=1 en=1 up=0 | count= 0 (0000) wrap=1
+--- Direction change ---
+t=466000 | rst=0 en=1 up=1 | count= 0 (0000) wrap=0
+t=475000 | rst=0 en=1 up=1 | count= 1 (0001) wrap=0
+t=485000 | rst=0 en=1 up=1 | count= 2 (0010) wrap=0
+t=495000 | rst=0 en=1 up=1 | count= 3 (0011) wrap=0
+t=505000 | rst=0 en=1 up=1 | count= 4 (0100) wrap=0
+t=515000 | rst=0 en=1 up=1 | count= 5 (0101) wrap=0
+t=516000 | rst=0 en=1 up=0 | count= 5 (0101) wrap=0
+t=525000 | rst=0 en=1 up=0 | count= 4 (0100) wrap=0
+t=535000 | rst=0 en=1 up=0 | count= 3 (0011) wrap=0
+t=545000 | rst=0 en=1 up=0 | count= 2 (0010) wrap=0
+t=546000 | rst=0 en=0 up=0 | count= 2 (0010) wrap=0
+
+*** TEST PASSED: all checks OK ***

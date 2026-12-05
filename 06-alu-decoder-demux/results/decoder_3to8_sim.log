@@ -1,0 +1,19 @@
+VCD info: dumpfile decoder_3to8.vcd opened for output.
+---- 3:8 Decoder Simulation ----
+Test 0: en=0 a=000 | y=00000000
+Test 1: en=0 a=001 | y=00000000
+Test 2: en=0 a=010 | y=00000000
+Test 3: en=0 a=011 | y=00000000
+Test 4: en=0 a=100 | y=00000000
+Test 5: en=0 a=101 | y=00000000
+Test 6: en=0 a=110 | y=00000000
+Test 7: en=0 a=111 | y=00000000
+Test 8: en=1 a=000 | y=00000001
+Test 9: en=1 a=001 | y=00000010
+Test 10: en=1 a=010 | y=00000100
+Test 11: en=1 a=011 | y=00001000
+Test 12: en=1 a=100 | y=00010000
+Test 13: en=1 a=101 | y=00100000
+Test 14: en=1 a=110 | y=01000000
+Test 15: en=1 a=111 | y=10000000
+---- Simulation finished ----
